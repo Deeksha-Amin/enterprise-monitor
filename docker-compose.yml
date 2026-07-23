@@ -1,0 +1,59 @@
+version: '3.8'
+
+services:
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - VITE_API_URL=http://localhost:5000/api
+    depends_on:
+      - backend
+    networks:
+      - enterprise-network
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "5000:5000"
+    environment:
+      - FLASK_ENV=production
+      - DATABASE_URL=sqlite:///enterprise_monitor.db
+    volumes:
+      - ./backend/backups:/app/backups
+      - ./company_data:/app/company_data
+      - enterprise_db:/app/data
+    networks:
+      - enterprise-network
+
+  # Optional: PostgreSQL database (uncomment to use)
+  # postgres:
+  #   image: postgres:15
+  #   environment:
+  #     POSTGRES_DB: enterprise_monitor
+  #     POSTGRES_USER: admin
+  #     POSTGRES_PASSWORD: securepassword
+  #   volumes:
+  #     - postgres_data:/var/lib/postgresql/data
+  #   networks:
+  #     - enterprise-network
+
+  # Optional: Redis for caching (uncomment to use)
+  # redis:
+  #   image: redis:7-alpine
+  #   ports:
+  #     - "6379:6379"
+  #   networks:
+  #     - enterprise-network
+
+networks:
+  enterprise-network:
+    driver: bridge
+
+volumes:
+  enterprise_db:
+  # postgres_data:

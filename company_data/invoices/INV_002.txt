@@ -1,0 +1,21 @@
+INVOICE #002
+===========
+
+Date: 2024-02-20
+Due Date: 2024-03-20
+
+Bill To:
+XYZ Industries
+456 Tech Park
+San Francisco, CA 94105
+
+Item Description:
+- Cloud Services: $3,500
+- Data Migration: $4,000
+- Training: $2,000
+
+Subtotal: $9,500
+Tax (8.5%): $807.50
+Total: $10,307.50
+
+Payment Terms: Net 30

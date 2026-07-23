@@ -1,0 +1,21 @@
+INVOICE #001
+===========
+
+Date: 2024-01-15
+Due Date: 2024-02-15
+
+Bill To:
+ABC Corporation
+123 Business Ave
+New York, NY 10001
+
+Item Description:
+- Consulting Services: $5,000
+- Software License: $2,500
+- Support Package: $1,500
+
+Subtotal: $9,000
+Tax (8%): $720
+Total: $9,720
+
+Payment Terms: Net 30

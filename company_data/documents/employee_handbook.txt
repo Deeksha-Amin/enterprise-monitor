@@ -1,0 +1,30 @@
+EMPLOYEE HANDBOOK
+================
+
+1. Company Overview
+   - Mission: To provide innovative enterprise solutions
+   - Vision: Leading the industry in technology and service
+   - Values: Integrity, Innovation, Excellence
+
+2. Workplace Policies
+   - Working Hours: 9 AM - 5 PM, Monday - Friday
+   - Remote Work: Available with manager approval
+   - Leave Policy: 20 days PTO per year
+   - Sick Leave: 10 days per year
+
+3. Code of Conduct
+   - Professional behavior expected at all times
+   - Respect for colleagues and clients
+   - Confidentiality of company information
+   - Zero tolerance for harassment
+
+4. Benefits
+   - Health insurance
+   - 401(k) matching
+   - Professional development budget
+   - Gym membership
+
+5. Contact Information
+   - HR: hr@company.com
+   - IT Support: support@company.com
+   - Emergency: 555-0000

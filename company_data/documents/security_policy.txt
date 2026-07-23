@@ -1,0 +1,32 @@
+SECURITY POLICY
+===============
+
+1. Access Control
+   - All employees must use strong passwords
+   - Two-factor authentication required
+   - Access granted on need-to-know basis
+   - Regular access reviews
+
+2. Data Protection
+   - Sensitive data must be encrypted
+   - No data storage on personal devices
+   - Regular data backups required
+   - Secure data transmission only
+
+3. Network Security
+   - VPN required for remote access
+   - No public Wi-Fi for company work
+   - Regular software updates mandatory
+   - Antivirus software required
+
+4. Incident Response
+   - Report security incidents immediately
+   - Security team: security@company.com
+   - Hotline: 555-SECURITY
+   - 24/7 monitoring active
+
+5. Compliance
+   - GDPR compliant
+   - SOC 2 certified
+   - Regular security audits
+   - Employee training quarterly
