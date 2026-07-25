@@ -2,7 +2,7 @@ import os
 from datetime import datetime
 
 def get_project_root():
-    return os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    return os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 def format_timestamp(timestamp):
     if isinstance(timestamp, str):

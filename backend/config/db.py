@@ -1,18 +1,20 @@
-import sqlite3
 import os
+import sqlite3
+from config.migrations import run_migrations
 
 DATABASE_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), 'enterprise_monitor.db')
+
 
 def get_db_connection():
     conn = sqlite3.connect(DATABASE_PATH)
     conn.row_factory = sqlite3.Row
     return conn
 
+
 def init_db():
     conn = get_db_connection()
     cursor = conn.cursor()
-    
-    # Create metrics table
+
     cursor.execute('''
         CREATE TABLE IF NOT EXISTS metrics (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -23,8 +25,7 @@ def init_db():
             timestamp DATETIME DEFAULT CURRENT_TIMESTAMP
         )
     ''')
-    
-    # Create alerts table
+
     cursor.execute('''
         CREATE TABLE IF NOT EXISTS alerts (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -35,8 +36,7 @@ def init_db():
             resolved BOOLEAN DEFAULT FALSE
         )
     ''')
-    
-    # Create backups table
+
     cursor.execute('''
         CREATE TABLE IF NOT EXISTS backups (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -47,8 +47,7 @@ def init_db():
             created_at DATETIME DEFAULT CURRENT_TIMESTAMP
         )
     ''')
-    
-    # Create servers table
+
     cursor.execute('''
         CREATE TABLE IF NOT EXISTS servers (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -61,6 +60,7 @@ def init_db():
             last_updated DATETIME DEFAULT CURRENT_TIMESTAMP
         )
     ''')
-    
+
     conn.commit()
+    run_migrations(conn)
     conn.close()
