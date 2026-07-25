@@ -1,0 +1,10 @@
+{
+  "name": "enterprise-data-protect",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "build": "npm --prefix frontend install && npm --prefix frontend run build"
+  }
+}

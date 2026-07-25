@@ -1,0 +1,13 @@
+services:
+  # Backend Web Service (Render.com Free Tier)
+  - type: web
+    name: enterprise-monitor-backend
+    env: python
+    region: singapore
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT
+    envVars:
+      - key: PORT
+        value: 5000
